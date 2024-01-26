@@ -1,4 +1,4 @@
-timestamp: 2024-01-23 19:09:15 +0700
-sequence: 5/5
-message: refactor: streamline config loader validation logic
-hash: 290605b02a2cf33fb7e67e68d0972da4f41c7a1ddfbf87c66a74f11ffdc008ed
+timestamp: 2024-01-26 15:33:13 +0700
+sequence: 1/1
+message: sec: enforce strict permission masks on state files
+hash: 6fb5c6cb1e5a45470ae2addee78ff8b3eae653cb843790e98492c4a4f96cd3e8

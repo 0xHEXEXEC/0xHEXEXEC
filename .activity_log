@@ -1,4 +1,4 @@
-timestamp: 2024-02-05 13:57:27 +0700
-sequence: 9/13
-message: chore: bump baseline dependencies and clean unused vars
-hash: eae6351cb7b894e9ae562a863dde95ae3580ce60655bbd2c03df0462ebae823f
+timestamp: 2024-02-05 14:12:29 +0700
+sequence: 10/13
+message: fix: prevent duplicate event trigger on reconnect
+hash: 93833e37c2092aba2331548d45f0749375cea6bd242800d38804a76995390186

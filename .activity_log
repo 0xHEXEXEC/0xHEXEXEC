@@ -1,4 +1,4 @@
-timestamp: 2024-02-06 18:57:51 +0700
-sequence: 3/4
-message: feat: implement modular parser for telemetry payloads
-hash: f5b95dd7f86e76330d7bcde1a058fbcdc2b987c2ce8c34858032848996e4a4b3
+timestamp: 2024-02-06 19:08:21 +0700
+sequence: 4/4
+message: sec: enforce strict permission masks on state files
+hash: 2763d1ecabc1500025b8b76904e49bb78da9e78f7029f4f6fdaced00dba0a892

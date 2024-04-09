@@ -1,4 +1,4 @@
-timestamp: 2024-04-09 14:25:56 +0700
-sequence: 6/10
-message: fix: handle edge case in socket timeout recovery
-hash: f071f4dbb9028d78d84a1f1cd2c6e6fc4ba5c10bc3f9514277496db66c22d39a
+timestamp: 2024-04-09 15:58:20 +0700
+sequence: 7/10
+message: feat: implement modular parser for telemetry payloads
+hash: 290eee75b0c72d5abaa5692b425babfb9bda56351c02273a0ee3c2a63ff6ed1f

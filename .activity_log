@@ -1,4 +1,4 @@
-timestamp: 2024-05-01 17:41:27 +0700
-sequence: 1/2
+timestamp: 2024-05-01 17:53:13 +0700
+sequence: 2/2
 message: sec: enforce strict permission masks on state files
-hash: 6d04707b860e9938451d6e6aca33fb6476518eec3a9fe86978a2cc08ea5552e9
+hash: 3f49ea26592809eeace8b175ef710cbe60a5025ca7f432b19c9f1532119eb9e9

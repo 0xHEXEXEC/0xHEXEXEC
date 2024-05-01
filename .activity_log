@@ -1,4 +1,4 @@
-timestamp: 2024-04-30 18:27:41 +0700
-sequence: 4/4
-message: docs: update architecture notes and setup steps
-hash: 31a5023179fc4a5aea61a3af7e84867f2fd255ff685615c89625b5309171af61
+timestamp: 2024-05-01 17:41:27 +0700
+sequence: 1/2
+message: sec: enforce strict permission masks on state files
+hash: 6d04707b860e9938451d6e6aca33fb6476518eec3a9fe86978a2cc08ea5552e9

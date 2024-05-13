@@ -1,4 +1,4 @@
-timestamp: 2024-05-10 19:02:20 +0700
-sequence: 5/5
-message: sec: enforce strict permission masks on state files
-hash: 025b0d5eec0afc182214b4eb0a882d8ee2d0fdcde65f3a58481d83254c922da9
+timestamp: 2024-05-13 11:18:16 +0700
+sequence: 1/6
+message: fix: prevent duplicate event trigger on reconnect
+hash: 15aa20c539d4b809e36b583404018738099509ba41bde19a5c289b0077f9dc60

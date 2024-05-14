@@ -1,4 +1,4 @@
-timestamp: 2024-05-14 10:33:01 +0700
-sequence: 1/2
-message: chore: bump baseline dependencies and clean unused vars
-hash: 1e86b01c6627a8dc84a24d23e51b347bbe7af89709647c57f6298d77bc39f03a
+timestamp: 2024-05-14 13:51:04 +0700
+sequence: 2/2
+message: refactor: streamline config loader validation logic
+hash: d5e7ebd8aea4d8062a1f256798cc4bf1ccca5f095a0a97ac74ea501bc7e0dc53

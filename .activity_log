@@ -1,4 +1,4 @@
-timestamp: 2024-05-30 17:20:54 +0700
-sequence: 5/5
-message: fix: handle edge case in socket timeout recovery
-hash: db8caba1b3867a1e377b8aecfea1ec9a1e9f02653cfafdc87f6cb558d02c69ac
+timestamp: 2024-06-03 10:33:13 +0700
+sequence: 1/14
+message: sec: enforce strict permission masks on state files
+hash: a1f1386749b9e7859a103e3f8eb79839ece9333ae6389a51a6977c32354de562

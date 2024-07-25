@@ -1,4 +1,4 @@
-timestamp: 2024-07-24 17:17:26 +0700
-sequence: 4/4
-message: fix: handle edge case in socket timeout recovery
-hash: 9021021efce423ef22f530ed187c326c3ae279281e989b79bbc46a47fd28d8f5
+timestamp: 2024-07-25 13:50:55 +0700
+sequence: 1/3
+message: ci: adjust runner caching and artifact paths
+hash: e5612b9a24f6fd99bdc4092e63f76a4c67d8a67345238aefb336895e712e6d20

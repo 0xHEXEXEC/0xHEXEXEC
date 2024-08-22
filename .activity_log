@@ -1,4 +1,4 @@
-timestamp: 2024-08-22 11:33:43 +0700
-sequence: 2/7
-message: feat: implement modular parser for telemetry payloads
-hash: 56e60bb4704392249cae3a90172298b982e60e48bb4c54c236863e987865f141
+timestamp: 2024-08-22 13:06:58 +0700
+sequence: 3/7
+message: fix: prevent duplicate event trigger on reconnect
+hash: fdd3ed5d6541eb4e98b415440c359d401e320e8717cc9848d0b462c2e21de943

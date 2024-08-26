@@ -1,4 +1,4 @@
-timestamp: 2024-08-26 11:25:24 +0700
-sequence: 2/7
-message: fix: prevent duplicate event trigger on reconnect
-hash: 0c588919dba2bc2fed6c6f23d0cd4765bdaaf1cfa84e9c59291322ce617c36de
+timestamp: 2024-08-26 11:56:03 +0700
+sequence: 3/7
+message: perf: reduce memory overhead during batch processing
+hash: 358bf884ef0f9b1f0214e728dc6140a734d68c80232173627cf5abc6c2a71dc3

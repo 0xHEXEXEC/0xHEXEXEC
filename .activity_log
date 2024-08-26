@@ -1,4 +1,4 @@
-timestamp: 2024-08-24 19:28:08 +0700
-sequence: 6/6
-message: perf: reduce memory overhead during batch processing
-hash: cda8665272fc65787f2f295a31ed6c027adb8f818530d1929478dc334ca78ec5
+timestamp: 2024-08-26 10:51:13 +0700
+sequence: 1/7
+message: sec: enforce strict permission masks on state files
+hash: 9fc91567abf6724d225d14aeb7d6d075a6df02e842b7aabd68e9ab2988af8f9a

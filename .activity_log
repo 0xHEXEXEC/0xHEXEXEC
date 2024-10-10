@@ -1,4 +1,4 @@
-timestamp: 2024-10-10 11:10:50 +0700
-sequence: 1/13
-message: chore: bump baseline dependencies and clean unused vars
-hash: 4cc7ae57348ef03335f6a8a7c9c39282e74aaabc7873ac292e4e80b9fb96410a
+timestamp: 2024-10-10 11:18:59 +0700
+sequence: 2/13
+message: feat: implement modular parser for telemetry payloads
+hash: c2b24282859e14c057a2ea545381658aba830c4644007142f448877dd82f77cf

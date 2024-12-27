@@ -1,4 +1,4 @@
-timestamp: 2024-12-25 17:56:00 +0700
-sequence: 2/2
-message: feat: add structured logging output for audit trail
-hash: 042ea9e3e74985c8e06c00fa26e203c13ad0475169eae041db7dc08a625616d0
+timestamp: 2024-12-27 10:33:18 +0700
+sequence: 1/13
+message: refactor: streamline config loader validation logic
+hash: d0506370c10e36584b23a98cb095012c70b6a3b8c03c984205d6ed261d4ded91

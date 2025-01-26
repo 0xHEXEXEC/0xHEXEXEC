@@ -1,4 +1,4 @@
-timestamp: 2025-01-26 14:29:59 +0700
-sequence: 2/3
-message: test: add boundary checks for input sanitizer
-hash: 953e3be461910b08eb2f939be0fd51e4895a65eda61b92380b680dccd7dd92dc
+timestamp: 2025-01-26 15:09:29 +0700
+sequence: 3/3
+message: refactor: streamline config loader validation logic
+hash: f159075a82d74b46b9c672f9226c27edeffc0f9560691ef9f1650f0c78229e76

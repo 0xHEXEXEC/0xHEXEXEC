@@ -1,4 +1,4 @@
-timestamp: 2025-01-30 15:55:42 +0700
-sequence: 6/6
-message: style: normalize formatting and shell script linting
-hash: 97cd6d9b0a53ef6b592ccc224247a5a046973402da54087dbc191d8e39623d01
+timestamp: 2025-02-01 14:18:13 +0700
+sequence: 1/6
+message: ci: adjust runner caching and artifact paths
+hash: 805531144b489a09b2704c53b303b1be82487e08fe62c6ab8a8f1c396987f57f

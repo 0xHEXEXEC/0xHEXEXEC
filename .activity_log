@@ -1,4 +1,4 @@
-timestamp: 2025-02-03 12:46:52 +0700
-sequence: 3/5
-message: fix: prevent duplicate event trigger on reconnect
-hash: c058318a0bb3520012653100d89fe2ed5c704ea43b93ba84c2782f2d5547c461
+timestamp: 2025-02-03 13:09:00 +0700
+sequence: 4/5
+message: refactor: streamline config loader validation logic
+hash: 775e41bc7fa1ad216eb3208f30134e65a3504e7c0f39d32c30d68ed7048ac4c3

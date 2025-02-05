@@ -1,4 +1,4 @@
-timestamp: 2025-02-05 12:29:28 +0700
-sequence: 3/5
-message: ci: adjust runner caching and artifact paths
-hash: b9cfbf85e98c756e941bdb44e91330dce0b5c6960ed95438dd34515b10c48018
+timestamp: 2025-02-05 14:04:12 +0700
+sequence: 4/5
+message: perf: reduce memory overhead during batch processing
+hash: f29bfbb2a59d4b507a2dc16b8bf593a5741bb805acdff53dc794507d211d118f

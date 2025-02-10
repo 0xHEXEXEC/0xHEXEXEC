@@ -1,4 +1,4 @@
-timestamp: 2025-02-10 12:24:45 +0700
-sequence: 4/5
-message: style: normalize formatting and shell script linting
-hash: bc21af264aae79035d79d3f38a5ef483429dc28b1bc72eb7e6119992282f7e6e
+timestamp: 2025-02-10 18:27:31 +0700
+sequence: 5/5
+message: sec: enforce strict permission masks on state files
+hash: 6cbb52ce71e45fe60d9bedaaf8b1e857ee39201545813ea230c8fbd88ce795b1

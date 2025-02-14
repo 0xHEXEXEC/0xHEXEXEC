@@ -1,4 +1,4 @@
-timestamp: 2025-02-14 10:36:41 +0700
-sequence: 1/6
-message: test: add boundary checks for input sanitizer
-hash: 45d74436a19b92911f9e51ccbb59483cb584a24fcaf262d5d37993224c9f8d8c
+timestamp: 2025-02-14 10:56:39 +0700
+sequence: 2/6
+message: docs: update architecture notes and setup steps
+hash: d1bb7e05cd2562eb531ba5341f6ac410e6ad1853f9f645ab453244ce656078fb

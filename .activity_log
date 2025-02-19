@@ -1,4 +1,4 @@
-timestamp: 2025-02-19 11:32:51 +0700
-sequence: 1/6
-message: fix: prevent duplicate event trigger on reconnect
-hash: 902698e2fcc5907bdffcfbc6d33657028fb733fa7961b8cd63a27b41d794bd4f
+timestamp: 2025-02-19 12:56:01 +0700
+sequence: 2/6
+message: feat: implement modular parser for telemetry payloads
+hash: fcf525fc36f59fc464dc30aeb3416487984507263a3393572cc4274d9fbffa62

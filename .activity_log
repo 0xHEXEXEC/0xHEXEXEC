@@ -1,4 +1,4 @@
-timestamp: 2025-02-21 11:43:18 +0700
-sequence: 2/4
-message: fix: handle edge case in socket timeout recovery
-hash: f71a01b52b531020c4b53bd7f28359d76dbcb4af9ccb095a9400430ffc3439c5
+timestamp: 2025-02-21 17:20:07 +0700
+sequence: 3/4
+message: perf: reduce memory overhead during batch processing
+hash: 1a500f58055a655ca0956dfbfebaa3449a3cf695ae44217590ff509083f071a7

@@ -1,4 +1,4 @@
-timestamp: 2025-04-21 11:25:12 +0700
-sequence: 2/11
-message: fix: prevent duplicate event trigger on reconnect
-hash: 739b32c93a584c0870ab1a00f5e382b423aab5255a9b8d7e6e29043c29a9ef61
+timestamp: 2025-04-21 12:09:00 +0700
+sequence: 3/11
+message: ci: adjust runner caching and artifact paths
+hash: dd1a635f51da57586a9710886077535ee602e5713a2f501ec653997dad30f877

@@ -1,4 +1,4 @@
-timestamp: 2025-04-23 13:25:17 +0700
-sequence: 2/4
-message: docs: update architecture notes and setup steps
-hash: 0f356daf953e5c32e0ef894899a0030907c9d1d9676c25266678e122c422c1a8
+timestamp: 2025-04-23 17:04:23 +0700
+sequence: 3/4
+message: fix: prevent duplicate event trigger on reconnect
+hash: 436243fddbe5522326b4117dc64a00512fe1a2cafce19558d95c399375710e91

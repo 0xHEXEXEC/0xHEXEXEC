@@ -1,4 +1,4 @@
-timestamp: 2025-04-29 11:49:14 +0700
-sequence: 3/4
-message: refactor: streamline config loader validation logic
-hash: 6327f8454ad7b682adfc14187353e63382d8e347fd505059da9c34bc6d352d96
+timestamp: 2025-04-29 19:22:30 +0700
+sequence: 4/4
+message: chore: bump baseline dependencies and clean unused vars
+hash: c71e8a5264812d7b4a796bbe926e6f07c5845c24e9288126489ec17974231546

@@ -1,4 +1,4 @@
-timestamp: 2025-05-01 16:52:07 +0700
-sequence: 3/3
-message: test: add boundary checks for input sanitizer
-hash: b303e8551491873ca41114f0f296d29991e0f23ec9aa295c1ac5b607499ef2f4
+timestamp: 2025-05-02 11:15:57 +0700
+sequence: 1/4
+message: ci: adjust runner caching and artifact paths
+hash: 072d136fcc63eb6c60321f302ed3cda4982253e2474e81d16f1ebd2e36b97b61

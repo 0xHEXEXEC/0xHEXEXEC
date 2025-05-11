@@ -1,4 +1,4 @@
-timestamp: 2025-05-11 16:17:10 +0700
-sequence: 6/10
-message: docs: update architecture notes and setup steps
-hash: 5a393b8a6d1e3db5328d2487685029203c55a51668ca85ed04c2005941c88de4
+timestamp: 2025-05-11 17:05:33 +0700
+sequence: 7/10
+message: perf: reduce memory overhead during batch processing
+hash: 108ae6494e1bc87f7e70ab9edf60476ffa9a6dab9844116fc1edbfc26d66c9b4

@@ -1,4 +1,4 @@
-timestamp: 2025-06-25 11:37:17 +0700
-sequence: 1/6
-message: refactor: streamline config loader validation logic
-hash: fad92d0acb45efeb10278f9cabe389293e5ec8cda889597018595d58c815fad0
+timestamp: 2025-06-25 12:00:25 +0700
+sequence: 2/6
+message: fix: handle edge case in socket timeout recovery
+hash: ad59d7b3e4be38c666133ed1f10517c43fc1a25648281179c90b1c175afa849e

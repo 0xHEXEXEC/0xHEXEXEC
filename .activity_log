@@ -1,4 +1,4 @@
-timestamp: 2025-06-26 12:12:29 +0700
-sequence: 3/4
+timestamp: 2025-06-26 19:28:07 +0700
+sequence: 4/4
 message: ci: adjust runner caching and artifact paths
-hash: 7f29a33738e51e890c9c88ab57161bdd6aff76a1b00b642f6b026e7337d8bab9
+hash: 043e2cf8c38b8220f90dc9f5dca1f696c81c03cae8d64c1b06e01b2662fe33bb

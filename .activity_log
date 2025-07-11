@@ -1,4 +1,4 @@
-timestamp: 2025-07-10 19:06:00 +0700
-sequence: 6/6
-message: feat: implement modular parser for telemetry payloads
-hash: 4da430c49e0bcd30db538576d24bb743893ea573f8de9df72c328a575bcf1b4a
+timestamp: 2025-07-11 16:30:55 +0700
+sequence: 1/1
+message: refactor: streamline config loader validation logic
+hash: 08584af02231b4439dbd86024cb30836ebade50bb60cdd6ca4c2f2ebfa1a4e8a

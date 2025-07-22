@@ -1,4 +1,4 @@
-timestamp: 2025-07-22 16:55:39 +0700
-sequence: 7/11
-message: docs: update architecture notes and setup steps
-hash: caf6acabf522fe01f8094282d796418852160f987d17b7df122ed5ac86d0c6d3
+timestamp: 2025-07-22 17:04:32 +0700
+sequence: 8/11
+message: feat: add structured logging output for audit trail
+hash: f5a27d432ef9851d8c4ad69613e93a29df6ce233cc58ad6690f0dc66d777c3a5

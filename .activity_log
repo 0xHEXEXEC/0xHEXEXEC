@@ -1,4 +1,4 @@
-timestamp: 2025-07-22 10:42:51 +0700
-sequence: 1/11
-message: perf: reduce memory overhead during batch processing
-hash: 518d1a28ab474b41a2b6f8f46a7328ee43066dd5795611c04a5abe814e2052a3
+timestamp: 2025-07-22 10:46:05 +0700
+sequence: 2/11
+message: fix: prevent duplicate event trigger on reconnect
+hash: 3d166646c1340968b04c6e44f301a54aef4e0fdbe89a794acfa1c2c222da25d5

@@ -1,4 +1,4 @@
-timestamp: 2025-07-30 14:45:13 +0700
-sequence: 2/3
+timestamp: 2025-07-30 17:28:51 +0700
+sequence: 3/3
 message: fix: prevent duplicate event trigger on reconnect
-hash: 9e2474af527d8ef387525b5bb5f35a1b8dcb3c054fb814bb5fb8371e2617d4aa
+hash: fe06119bac01947068cc0799ec0d6cc592ace208db79aea0fc5163d61521b799

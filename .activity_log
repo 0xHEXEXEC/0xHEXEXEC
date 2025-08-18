@@ -1,4 +1,4 @@
-timestamp: 2025-08-18 13:56:38 +0700
-sequence: 3/9
-message: refactor: streamline config loader validation logic
-hash: b87cb2b97a7ab78f860578ea9a0e6f8b68e630e084ddea0b477d7d88717662a9
+timestamp: 2025-08-18 14:48:27 +0700
+sequence: 4/9
+message: feat: implement modular parser for telemetry payloads
+hash: 763f9a8a93656d952d73e343f2741353117ce5bd7801f14decfb701d1965ae33

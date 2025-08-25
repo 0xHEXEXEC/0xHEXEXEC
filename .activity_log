@@ -1,4 +1,4 @@
-timestamp: 2025-08-23 16:36:50 +0700
-sequence: 2/2
-message: test: add boundary checks for input sanitizer
-hash: ecb119cebac568d1cb23ef1687ca977c43f93c4ddc3d238eb5c6318ed3376206
+timestamp: 2025-08-25 11:15:17 +0700
+sequence: 1/10
+message: feat: implement modular parser for telemetry payloads
+hash: 83ae3563170df9a422cae94f117cd0df627a00d1e2e1f0c5b997fd3dcecb5400

@@ -1,4 +1,4 @@
-timestamp: 2025-08-25 18:05:15 +0700
-sequence: 9/10
-message: test: add boundary checks for input sanitizer
-hash: d3bd3972baaf04ac35b5bcdb65db14c86748fc599f76caf3d948123115275d10
+timestamp: 2025-08-25 19:35:42 +0700
+sequence: 10/10
+message: fix: prevent duplicate event trigger on reconnect
+hash: 197bab8c3683215e699c5ca761451781585fb39e2622890e4130e43224fdb44b

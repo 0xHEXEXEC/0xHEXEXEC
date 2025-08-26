@@ -1,4 +1,4 @@
-timestamp: 2025-08-26 12:40:54 +0700
-sequence: 5/9
-message: style: normalize formatting and shell script linting
-hash: 78deb10ec527f242f7d8e782e96310c203d2cdbba21e6f5e37fe6d7470d84014
+timestamp: 2025-08-26 14:04:29 +0700
+sequence: 6/9
+message: chore: bump baseline dependencies and clean unused vars
+hash: bf0b2ffe950fae7dd7b49040e1eb391315fdd113a77a4b32e621645d0384fbcf

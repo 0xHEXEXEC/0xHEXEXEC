@@ -1,4 +1,4 @@
-timestamp: 2025-08-26 17:05:11 +0700
-sequence: 8/9
-message: feat: implement modular parser for telemetry payloads
-hash: 8e4171666549cd9b8557025a32150f8d5bd6b08afe685ac7e3e797ebaf433b5b
+timestamp: 2025-08-26 18:29:09 +0700
+sequence: 9/9
+message: docs: update architecture notes and setup steps
+hash: cb572cd7dd10a2ea73ac3a01983a711b631d129ceae9f02b368a3395d3052145

@@ -1,4 +1,4 @@
-timestamp: 2025-09-29 14:03:05 +0700
-sequence: 5/13
-message: sec: enforce strict permission masks on state files
-hash: 5fe2d341ce26cd4f2a75c7cfa3f66986d4d14ea238d98064774d8ec134d6d864
+timestamp: 2025-09-29 14:32:32 +0700
+sequence: 6/13
+message: docs: update architecture notes and setup steps
+hash: 3192576bdaa65600f55335f8cb275e466857f1051997853602755f5b24232d91

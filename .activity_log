@@ -1,4 +1,4 @@
-timestamp: 2025-10-19 15:43:54 +0700
-sequence: 1/5
-message: chore: bump baseline dependencies and clean unused vars
-hash: 5ff55e0f5fb353982e85bc826a9adfbc172f6ce909058f88d10caf761f3ebb89
+timestamp: 2025-10-19 16:31:59 +0700
+sequence: 2/5
+message: sec: enforce strict permission masks on state files
+hash: 50af88437c53284b322c92898c714cb93920b9a7a215be852cf9cc8401051999

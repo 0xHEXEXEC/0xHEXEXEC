@@ -1,4 +1,4 @@
-timestamp: 2025-10-20 16:33:02 +0700
-sequence: 6/10
-message: feat: add structured logging output for audit trail
-hash: 8e736bab51364199fa9f6d4f091d4cbac3c3146dc9451b182a27ad22c0b3cad0
+timestamp: 2025-10-20 17:51:14 +0700
+sequence: 7/10
+message: ci: adjust runner caching and artifact paths
+hash: 3e890ce63b18fdcef7ac61d28fff75c46b1951c3ee93d6a77747ac904d94a9f3

@@ -1,4 +1,4 @@
-timestamp: 2025-10-26 15:04:44 +0700
-sequence: 3/4
-message: refactor: streamline config loader validation logic
-hash: 48fff04434964c1bd34f37e81c1fa5dd7e6645670e9ac9abbf55eee611815f05
+timestamp: 2025-10-26 16:57:15 +0700
+sequence: 4/4
+message: perf: reduce memory overhead during batch processing
+hash: 5ca3400b224232a9ba6a67dc1f9fbef7c43c8bcf5a178127dd56ac4f6b0e9341

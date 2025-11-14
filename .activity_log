@@ -1,4 +1,4 @@
-timestamp: 2025-11-13 17:51:18 +0700
-sequence: 5/5
-message: docs: update architecture notes and setup steps
-hash: 8b61c23fee0a9d4d03e12d46940d55c7cff353fa36c6a54b12ffb745983d5cb2
+timestamp: 2025-11-14 14:28:28 +0700
+sequence: 1/4
+message: fix: handle edge case in socket timeout recovery
+hash: 3c7d5d4487c339108d0bbb3b73700359dcc41e67731d219bc3b6a3a4385798be

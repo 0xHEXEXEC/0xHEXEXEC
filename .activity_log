@@ -1,4 +1,4 @@
-timestamp: 2025-11-21 13:10:05 +0700
-sequence: 4/6
-message: style: normalize formatting and shell script linting
-hash: 402d2dd730137b141c6127880950ac715ff9a6eb3f028b89131381cea2f45653
+timestamp: 2025-11-21 13:38:16 +0700
+sequence: 5/6
+message: fix: handle edge case in socket timeout recovery
+hash: 3730ab3b93b638d11dafa831b4182810fc44f1a4aa2fb3a0158bf9c0f442319f

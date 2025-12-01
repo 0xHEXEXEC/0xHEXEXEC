@@ -1,4 +1,4 @@
-timestamp: 2025-11-30 18:51:56 +0700
-sequence: 5/5
-message: style: normalize formatting and shell script linting
-hash: 2f3f48300797cf728444454d9480b5a1a7fc9267fc1b1385806be0f739d1955b
+timestamp: 2025-12-01 15:07:09 +0700
+sequence: 1/5
+message: refactor: streamline config loader validation logic
+hash: a5b26c83a07e6810fcb111e84a042f091a3c0d2b4908132406384c34dd559be7

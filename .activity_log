@@ -1,4 +1,4 @@
-timestamp: 2025-12-13 10:33:59 +0700
-sequence: 1/1
-message: sec: enforce strict permission masks on state files
-hash: 2143a3cfafd0d03f29be608458d434263f769e4d8eb03919e3a277b060d8904c
+timestamp: 2025-12-16 11:03:28 +0700
+sequence: 1/4
+message: refactor: streamline config loader validation logic
+hash: 28bda6efbefbc1a6a228f2e58194230c4bd3d5bce54d19124c38981a9ceb6883

@@ -1,4 +1,4 @@
-timestamp: 2025-12-17 12:54:04 +0700
-sequence: 1/4
-message: test: add boundary checks for input sanitizer
-hash: 6a09a5797fd707a8105f33c56442aafd30712ea73da6814f8b0257b2db0fdf24
+timestamp: 2025-12-17 13:48:26 +0700
+sequence: 2/4
+message: fix: handle edge case in socket timeout recovery
+hash: 544d20ee019ad23d4de718594f95ec6d55fa9bc4a0c8629589d480f8f7ad029a

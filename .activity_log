@@ -1,4 +1,4 @@
-timestamp: 2026-01-06 13:04:03 +0700
-sequence: 3/13
-message: test: add boundary checks for input sanitizer
-hash: c8b5b3e8979ebae79a645c0c9525f142b27bd0dce3227301643d4c5dbfef4c91
+timestamp: 2026-01-06 14:07:24 +0700
+sequence: 4/13
+message: chore: bump baseline dependencies and clean unused vars
+hash: d86ebe94b14e7448c8e4f63d9c6032cfd0450e9d2d523105b5806b9d14a2aabf

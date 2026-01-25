@@ -1,4 +1,4 @@
-timestamp: 2026-01-25 12:10:12 +0700
-sequence: 3/12
-message: feat: add structured logging output for audit trail
-hash: a05bc795ad5fdeb9e83ab1ab7cd4fef619b7aca973424a2da623efedac1ee0f1
+timestamp: 2026-01-25 12:27:13 +0700
+sequence: 4/12
+message: feat: implement modular parser for telemetry payloads
+hash: 3f0f38bc5afe9fc59c65f09ddbea4e7c897d0226592357724f66fd2f95d7560e

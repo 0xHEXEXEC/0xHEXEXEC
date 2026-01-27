@@ -1,4 +1,4 @@
-timestamp: 2026-01-27 14:37:20 +0700
-sequence: 3/6
-message: docs: update architecture notes and setup steps
-hash: cb10df1200968d9d26bc95110601818ec78e37d3200fb98526ada20b6c50420d
+timestamp: 2026-01-27 17:28:27 +0700
+sequence: 4/6
+message: chore: bump baseline dependencies and clean unused vars
+hash: a4aea2c9ae9182a5d00a6eea3bdf29ad8c4ded75da6aece4310e6fb3e93c7d88

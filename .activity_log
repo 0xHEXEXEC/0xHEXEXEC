@@ -1,4 +1,4 @@
-timestamp: 2026-02-24 13:27:20 +0700
-sequence: 1/2
-message: ci: adjust runner caching and artifact paths
-hash: 81b2de43256eef39da012321abab9477f718631b89d7bce8817e076bccce9c14
+timestamp: 2026-02-24 16:10:19 +0700
+sequence: 2/2
+message: refactor: streamline config loader validation logic
+hash: 235881b0b7997837d856262daab606e6254dc9aa5475a82852d7439b28179b0c

@@ -1,4 +1,4 @@
-timestamp: 2026-02-23 18:46:50 +0700
-sequence: 6/6
-message: feat: implement modular parser for telemetry payloads
-hash: fa99f9e2c816a566a42d59d09e3c5802b7cad1a7ababa80044f75f77c6290fd1
+timestamp: 2026-02-24 13:27:20 +0700
+sequence: 1/2
+message: ci: adjust runner caching and artifact paths
+hash: 81b2de43256eef39da012321abab9477f718631b89d7bce8817e076bccce9c14

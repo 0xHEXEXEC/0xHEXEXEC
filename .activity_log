@@ -1,4 +1,4 @@
-timestamp: 2026-03-03 11:14:53 +0700
-sequence: 1/4
-message: ci: adjust runner caching and artifact paths
-hash: 8b3189b99b1cfdb221da86f8be7c31c56a2512526e8673ff0ec33f2701ba82e1
+timestamp: 2026-03-03 15:41:10 +0700
+sequence: 2/4
+message: chore: bump baseline dependencies and clean unused vars
+hash: 2112ff77ca5b75a61504229c1a94c861aa8ad993cdef497ebb2535fc88057ec0

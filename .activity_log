@@ -1,4 +1,4 @@
-timestamp: 2026-03-06 14:09:20 +0700
-sequence: 1/2
+timestamp: 2026-03-06 16:48:19 +0700
+sequence: 2/2
 message: refactor: streamline config loader validation logic
-hash: 771c888523db1695b6bea017865439ac46193f2ab9e82b4b87b41a30e224568c
+hash: 6d0aa2b0bdb2d2bedd30721ec62cf0d68f43469c1da359cb6a9c7404b6e39c08

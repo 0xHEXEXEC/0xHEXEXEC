@@ -1,4 +1,4 @@
-timestamp: 2026-03-29 16:05:57 +0700
-sequence: 3/4
-message: chore: bump baseline dependencies and clean unused vars
-hash: b9d2e892dde29d38554a7215e11ccdaa4f5d41a733c65c280c0633b81ea3750d
+timestamp: 2026-03-29 19:07:03 +0700
+sequence: 4/4
+message: docs: update architecture notes and setup steps
+hash: ef70047984c8bafc52a8123ee444494dff3a4a7e298b693ceb83fc907d9fcf5e

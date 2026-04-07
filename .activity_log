@@ -1,4 +1,4 @@
-timestamp: 2026-04-03 17:24:09 +0700
-sequence: 3/3
-message: style: normalize formatting and shell script linting
-hash: a5130ecbc68b27833f85242d95d04df66701a960c07d357bae1bfe8b1109c244
+timestamp: 2026-04-07 10:41:57 +0700
+sequence: 1/6
+message: docs: update architecture notes and setup steps
+hash: 827b8b083be46b69282e4b132d2986bf3a282b3566906856823f8eae2d378da2

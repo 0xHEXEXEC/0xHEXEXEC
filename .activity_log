@@ -1,4 +1,4 @@
-timestamp: 2026-04-15 15:40:00 +0700
-sequence: 6/6
-message: fix: prevent duplicate event trigger on reconnect
-hash: 21f520c24bbe57b5ddb5066bd32010ddc86eacaf572efcfc0618c2944a1ba4d6
+timestamp: 2026-04-16 10:36:03 +0700
+sequence: 1/3
+message: feat: add structured logging output for audit trail
+hash: 6a3fc4b1b7b54693602a9b35aff6d5897b42c2e458235628cc8e4dcffa29b90d

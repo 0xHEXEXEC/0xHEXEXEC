@@ -1,4 +1,4 @@
-timestamp: 2026-04-25 13:10:07 +0700
-sequence: 5/6
-message: chore: bump baseline dependencies and clean unused vars
-hash: 9b6a0d988320d3f815ab3dfc00b9dd8ef483ae0b28bf0ab6997a5ef0ab122eb2
+timestamp: 2026-04-25 19:03:11 +0700
+sequence: 6/6
+message: perf: reduce memory overhead during batch processing
+hash: 839a7b7745fc50b517bcec882d976d188d5106f7f1b2891bae0a08c8d9447fd3

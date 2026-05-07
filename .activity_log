@@ -1,4 +1,4 @@
-timestamp: 2026-05-07 16:26:45 +0700
-sequence: 4/6
-message: sec: enforce strict permission masks on state files
-hash: 26e7855d191bcf40b507518c79ad38b90f88c1a307bdc08a6fa39d41bf822a51
+timestamp: 2026-05-07 16:48:10 +0700
+sequence: 5/6
+message: ci: adjust runner caching and artifact paths
+hash: daf994f69dd3180ec37927289bc6c0db9967d69b8b8c7c9acd40abdd1f5c0f80

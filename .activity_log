@@ -1,4 +1,4 @@
-timestamp: 2026-05-10 16:35:35 +0700
-sequence: 2/3
-message: docs: update architecture notes and setup steps
-hash: b4fabbcd29323a7539e8be5a7c776a0cd197873782f6f5a087333c8aba674b5d
+timestamp: 2026-05-10 16:55:07 +0700
+sequence: 3/3
+message: ci: adjust runner caching and artifact paths
+hash: 758ba35d22b9466a7cff439bbb89a5118f1f9f91fb5f24713929abc71e00f90b

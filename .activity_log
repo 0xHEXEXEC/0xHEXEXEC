@@ -1,4 +1,4 @@
-timestamp: 2026-07-01 13:29:12 +0700
-sequence: 1/2
-message: fix: handle edge case in socket timeout recovery
-hash: f00e50e93a564f020c94a1f39e64dd27772e5478468e835372c0df5635472cf9
+timestamp: 2026-07-01 14:33:51 +0700
+sequence: 2/2
+message: chore: bump baseline dependencies and clean unused vars
+hash: be83181b604a1ab0b1056ba2399297dcad1116ad75f35adf2b6855c0d3b5e4b9

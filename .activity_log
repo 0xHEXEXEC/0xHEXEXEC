@@ -1,4 +1,4 @@
-timestamp: 2026-07-18 11:09:02 +0700
-sequence: 1/5
-message: style: normalize formatting and shell script linting
-hash: d551a10ec5ce141edad16ff756998cbcb06e75147817b903dcfb2228cd009d4e
+timestamp: 2026-07-18 11:10:27 +0700
+sequence: 2/5
+message: feat: implement modular parser for telemetry payloads
+hash: 05253e9fc58af256effa560a9394e008d0bbc6c2dbf336dcd90de4f646b16e8f

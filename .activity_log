@@ -1,4 +1,4 @@
-timestamp: 2026-07-27 11:20:50 +0700
-sequence: 2/13
-message: fix: prevent duplicate event trigger on reconnect
-hash: d6653be785c171887c6d48c07a33c0faae6b4cd9a9665f9eeec50d01c48ecfe3
+timestamp: 2026-07-27 11:51:24 +0700
+sequence: 3/13
+message: style: normalize formatting and shell script linting
+hash: 4fcc90333666bd009fe2848dee480f05cdd75870251477dafd6b2ced580d5553

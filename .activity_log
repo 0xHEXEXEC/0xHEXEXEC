@@ -1,4 +1,4 @@
-timestamp: 2026-07-27 16:53:58 +0700
-sequence: 9/13
-message: fix: handle edge case in socket timeout recovery
-hash: e5be151c9da1efaa685d377b4d2ae2d5a814f92a1e9f2eb5349a372ed60f361b
+timestamp: 2026-07-27 16:55:45 +0700
+sequence: 10/13
+message: fix: prevent duplicate event trigger on reconnect
+hash: bdbbcd21ecb47a807e5769064a19cd335f7f312083d994da6baa345bbb69ccd9

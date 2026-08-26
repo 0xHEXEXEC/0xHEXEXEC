@@ -1,4 +1,4 @@
-timestamp: 2026-08-26 14:01:58 +0700
-sequence: 5/11
-message: sec: enforce strict permission masks on state files
-hash: 1841837f36424efbbe97623949a8e3a38c5b6fafd21b88eff923b2acd1a4e2ad
+timestamp: 2026-08-26 14:58:58 +0700
+sequence: 6/11
+message: feat: implement modular parser for telemetry payloads
+hash: a61f0b804761ed31157de3aa5c61f326fab50df567eb55e0e193ddb6e5d60063

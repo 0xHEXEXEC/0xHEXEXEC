@@ -1,4 +1,4 @@
-timestamp: 2026-09-14 11:10:00 +0700
-sequence: 1/2
-message: test: add boundary checks for input sanitizer
-hash: 71f1205f8a92dfdf197a60ff1f526ee020050928b239b1d0d44e46d0f4b14f6f
+timestamp: 2026-09-14 14:12:58 +0700
+sequence: 2/2
+message: sec: enforce strict permission masks on state files
+hash: c87715fea1b97cd4dfe3dfebecb3a96b337d0cb3a63edcc59ff6deda61e39764

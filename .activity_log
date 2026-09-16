@@ -1,4 +1,4 @@
-timestamp: 2026-09-15 16:50:04 +0700
-sequence: 3/3
-message: perf: reduce memory overhead during batch processing
-hash: c5dc058842ecc63a8092eb9c04d087d9e85180dde107a16e98847414667eae4c
+timestamp: 2026-09-16 10:46:38 +0700
+sequence: 1/3
+message: docs: update architecture notes and setup steps
+hash: f4e994fdbc1feb1f1a0d2842012e853be5418a41cb1cb5b734423b28b63af016

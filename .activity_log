@@ -1,4 +1,4 @@
-timestamp: 2026-10-09 19:18:01 +0700
-sequence: 13/13
-message: feat: add structured logging output for audit trail
-hash: 8f2ce114c1321a13eb6f0924c43ee6be2610cb4ab41e5740bb0c24bd1ad20bfa
+timestamp: 2026-10-13 11:24:22 +0700
+sequence: 1/3
+message: docs: update architecture notes and setup steps
+hash: b87f5bb51ee728ac44523f6e88180cb0054201b265de2f04d8dc271ddd18fda0

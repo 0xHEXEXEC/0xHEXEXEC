@@ -1,4 +1,4 @@
-timestamp: 2026-11-01 18:48:41 +0700
-sequence: 4/4
-message: refactor: streamline config loader validation logic
-hash: 109a8f09c261e97c04331f863a0d93c0a801ba95b7f0b1c11832a0b018a4e831
+timestamp: 2026-11-02 10:34:33 +0700
+sequence: 1/5
+message: docs: update architecture notes and setup steps
+hash: 20b20087bc1cd0f7b13527fdfd8a7031708b0ff2981f845ac4aa149c15781ef4

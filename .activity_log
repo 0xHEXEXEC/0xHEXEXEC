@@ -1,4 +1,4 @@
-timestamp: 2026-11-07 12:05:28 +0700
-sequence: 2/6
-message: fix: prevent duplicate event trigger on reconnect
-hash: e773753454c5deffd7cda60718b055a84a8620491b4786e934fe148b030d69df
+timestamp: 2026-11-07 13:09:00 +0700
+sequence: 3/6
+message: sec: enforce strict permission masks on state files
+hash: 2bb48d7e0503c4749e9a042612a1bdf1989ec818d81b1c56cfb3c0d2280b124e

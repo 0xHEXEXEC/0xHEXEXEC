@@ -1,4 +1,4 @@
-timestamp: 2026-11-19 18:03:45 +0700
-sequence: 7/8
-message: feat: add structured logging output for audit trail
-hash: 5eb0ccbeee40d7669072e8232a0f058333cdc604de67c35bcd8b73b1e89324ea
+timestamp: 2026-11-19 18:42:37 +0700
+sequence: 8/8
+message: sec: enforce strict permission masks on state files
+hash: a1cc33008970bafc0e18874b7b95a152060f1972eb834e715ca90e95b655ba00

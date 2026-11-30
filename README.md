@@ -1,27 +1,27 @@
-<div align="center">
-
-<!-- Animated Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=800&height=100&lines=Everything+belongs+to+just+one+%22%24employee%22;Code.+Open+Source.+Cybersecurity.;No+name%2C+no+face%2C+just+the+work." alt="Typing SVG" />
-
-<br>
-
-<img align="right" src="assets/profiles.png" width="180" style="border-radius: 12px; border: 3px solid #3B82F6;" alt="profile">
-
-<!-- Status Badges -->
-<p>
-  <img src="https://img.shields.io/badge/📍_Location-Undisclosed-00D9FF?style=for-the-badge&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/🚀_Status-Open_to_Collaborate-4CAF50?style=for-the-badge&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/💼_Role-Employee_of_an_Unnamed_Org-8B5CF6?style=for-the-badge&labelColor=1a1a1a" />
-</p>
-
-<!-- GitHub Stats (self-referencing only) -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=0xHEXEXEC&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/0xHEXEXEC?style=for-the-badge&logo=github&label=Followers&color=00D9FF" />
-  <img src="https://img.shields.io/github/stars/0xHEXEXEC?style=for-the-badge&logo=github&label=Total%20Stars&color=FFA726" />
-</p>
-
-</div>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <!-- Animated Header -->
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=640&height=70&lines=Everything+belongs+to+just+one+%22%24employee%22;Code.+Open+Source.+Cybersecurity.;No+name%2C+no+face%2C+just+the+work." alt="Typing SVG" />
+      <br />
+      <!-- Status Badges -->
+      <p>
+        <img src="https://img.shields.io/badge/📍_Location-Undisclosed-00D9FF?style=for-the-badge&labelColor=1a1a1a" />
+        <img src="https://img.shields.io/badge/🚀_Status-Open_to_Collaborate-4CAF50?style=for-the-badge&labelColor=1a1a1a" />
+        <img src="https://img.shields.io/badge/💼_Role-Employee_of_an_Unnamed_Org-8B5CF6?style=for-the-badge&labelColor=1a1a1a" />
+      </p>
+      <!-- GitHub Stats (self-referencing only) -->
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=0xHEXEXEC&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+        <img src="https://img.shields.io/github/followers/0xHEXEXEC?style=for-the-badge&logo=github&label=Followers&color=00D9FF" />
+        <img src="https://img.shields.io/github/stars/0xHEXEXEC?style=for-the-badge&logo=github&label=Total%20Stars&color=FFA726" />
+      </p>
+    </td>
+    <td align="right" valign="middle" width="200">
+      <img src="assets/profiles.png" width="180" alt="profile" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -46,35 +46,22 @@ const whoami = {
 
 ## 🛠️ **Interests & Focus**
 
-<div align="center">
-
 <table>
-<tr>
-<td align="center" width="33%">
-
-**Open Source**
-
-<img src="https://img.shields.io/badge/OSS-Contributor-FF6B6B?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
-
-</td>
-<td align="center" width="33%">
-
-**Programming**
-
-<img src="https://img.shields.io/badge/Languages-Polyglot-00D9FF?style=for-the-badge&logo=codeforces&logoColor=white" />
-
-</td>
-<td align="center" width="33%">
-
-**Cybersecurity**
-
-<img src="https://img.shields.io/badge/Security-Offensive%2FDefensive-8B5CF6?style=for-the-badge&logo=hackaday&logoColor=white" />
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="33%">
+      <b>Open Source</b><br /><br />
+      <img src="https://img.shields.io/badge/OSS-Contributor-FF6B6B?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <b>Programming</b><br /><br />
+      <img src="https://img.shields.io/badge/Languages-Polyglot-00D9FF?style=for-the-badge&logo=codeforces&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <b>Cybersecurity</b><br /><br />
+      <img src="https://img.shields.io/badge/Security-Offensive%2FDefensive-8B5CF6?style=for-the-badge&logo=hackaday&logoColor=white" />
+    </td>
+  </tr>
 </table>
-
-</div>
 
 ---
 

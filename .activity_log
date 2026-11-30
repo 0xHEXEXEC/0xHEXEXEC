@@ -1,4 +1,4 @@
-timestamp: 2026-11-30 14:24:50 +0700
-sequence: 14/28
-message: refactor: decouple caching layer from state manager
-hash: de1670c456f02a24e7569b6b380fcef5eb09d1378e3bd93dfd503bba703a9599
+timestamp: 2026-11-30 14:44:27 +0700
+sequence: 15/28
+message: perf: optimize memory footprint on batch serialization
+hash: 9b1ab44ffa3ffc19593c8c876d522ab44d7a8d600cc8dbeca7b68d5650d83c54

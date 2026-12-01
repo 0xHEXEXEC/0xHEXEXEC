@@ -1,4 +1,4 @@
-timestamp: 2026-12-01 18:53:38 +0700
-sequence: 12/13
-message: chore: bump baseline dependencies and clean unused vars
-hash: 98ad4aaa305d49d4b1e7b14d7cd5d58dc1ec206c000bac21fff4d2df3b417711
+timestamp: 2026-12-01 19:25:32 +0700
+sequence: 13/13
+message: style: normalize formatting and shell script linting
+hash: 863cfdb73844142d78f3e872757a1d0ff691767a505a0a595f72a87fb7971a07

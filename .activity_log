@@ -1,4 +1,4 @@
-timestamp: 2026-12-01 15:17:06 +0700
-sequence: 16/27
-message: style: harmonize palette variables across dark mode
-hash: 0bb612259a42cf9c072435262b37abff74be32468b421875b538c18f0d6df0c0
+timestamp: 2026-12-01 15:44:03 +0700
+sequence: 17/27
+message: test: add integration test cases for push endpoint
+hash: 15baa5e8eb5b87a847325811536c1c790f1f0b2c7467aa722fa8f3916a5e2383

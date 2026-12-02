@@ -1,4 +1,4 @@
-timestamp: 2026-12-02 18:40:50 +0700
-sequence: 28/32
-message: chore: update upstream dependency lockfile definitions
-hash: 06c674ce27ee9cabfa5bef9b554445acbb3f46327ad327909eb17d7e42821297
+timestamp: 2026-12-02 19:01:12 +0700
+sequence: 29/32
+message: ci: tune artifact retention policies on pipeline jobs
+hash: 5f0782ae29a08a9fce2551926610cfe9a536f4c134a302a25077173e34c62ce0

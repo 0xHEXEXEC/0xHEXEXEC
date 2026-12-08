@@ -1,4 +1,4 @@
-timestamp: 2026-12-08 10:49:14 +0700
-sequence: 5/29
-message: perf: optimize memory footprint on batch serialization
-hash: 95ce5b66a6e91b3080c8631a7d751727fa4d3e870afd24bb9e6de755c01c2bc3
+timestamp: 2026-12-08 11:10:16 +0700
+sequence: 6/29
+message: style: harmonize palette variables across dark mode
+hash: 5c7d477160b456a14bfba97c5a5df151b8e5a8509acf2e8ffb78cb83326bd67a

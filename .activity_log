@@ -1,4 +1,4 @@
-timestamp: 2026-12-10 10:18:02 +0700
-sequence: 3/27
-message: docs: update API authentication sequence diagram
-hash: 54998923a7debb8a427c363ee0039678b2ba03d958c9ae13c5f1ef2500bce3fa
+timestamp: 2026-12-10 10:47:08 +0700
+sequence: 4/27
+message: refactor: decouple caching layer from state manager
+hash: 4a2217437a76f0f0706261b72029ccd83032bacb6feb46fe3e940318ca380c60

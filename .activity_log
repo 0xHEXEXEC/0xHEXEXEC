@@ -1,4 +1,4 @@
-timestamp: 2026-12-10 18:15:16 +0700
-sequence: 22/27
-message: fix: resolve race condition in token refresh worker
-hash: bf4d92f2bcf8aec79fe453094b988bfaa8815ccff33cabcd231e9076ed337213
+timestamp: 2026-12-10 18:34:19 +0700
+sequence: 23/27
+message: docs: update API authentication sequence diagram
+hash: 8548d1719c5d6cc590ea8f103fda67065ec62266b942820f138d46376bffdf34

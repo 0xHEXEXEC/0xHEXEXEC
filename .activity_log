@@ -1,4 +1,4 @@
-timestamp: 2026-12-11 13:06:08 +0700
-sequence: 11/30
-message: feat: implement responsive grid breakpoints for dashboard
-hash: 63660294905deb1b8bbe12ac1e2417b3193afc16e99445617a6868b9a3a3974b
+timestamp: 2026-12-11 13:30:23 +0700
+sequence: 12/30
+message: fix: resolve race condition in token refresh worker
+hash: c2295d3873454be3e961d3fddf67591092730f66dbfd02f338d5f917c44e5991

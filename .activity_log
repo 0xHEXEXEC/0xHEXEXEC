@@ -1,4 +1,4 @@
-timestamp: 2026-12-12 16:08:12 +0700
-sequence: 19/28
-message: ci: tune artifact retention policies on pipeline jobs
-hash: 957aa20307c3e6bd574d1f3d77b15638b440ea240f90f5806a2ede0368d5fb90
+timestamp: 2026-12-12 16:25:53 +0700
+sequence: 20/28
+message: sec: sanitize payload inputs to prevent injection vectors
+hash: fdb4ef2809cdef0964453be35a8de700afef098b842553d3a9f746a4b75dd771

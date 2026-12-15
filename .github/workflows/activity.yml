@@ -1,0 +1,91 @@
+name: Daily Activity
+
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Generate organic daily commits
+        env:
+          TZ: Asia/Bangkok
+        run: |
+          set -e
+
+          dow=$(date +%u)
+          if [ "$dow" -ge 6 ]; then
+            skip_chance=55
+          else
+            skip_chance=18
+          fi
+
+          if [ $((RANDOM % 100)) -lt $skip_chance ]; then
+            echo "Taking a break today. No commits generated."
+            exit 0
+          fi
+
+          git config user.name "0xHEXEXEC"
+          git config user.email "0xHEXEXEC@proton.me"
+
+          messages=(
+            "feat: implement modular parser for telemetry payloads"
+            "fix: handle edge case in socket timeout recovery"
+            "docs: update architecture notes and setup steps"
+            "refactor: streamline config loader validation logic"
+            "perf: reduce memory overhead during batch processing"
+            "style: normalize formatting and shell script linting"
+            "test: add boundary checks for input sanitizer"
+            "chore: bump baseline dependencies and clean unused vars"
+            "ci: adjust runner caching and artifact paths"
+            "sec: enforce strict permission masks on state files"
+          )
+
+          if [ $((RANDOM % 100)) -lt 85 ]; then
+            total_commits=$(( (RANDOM % 6) + 1 ))
+          else
+            total_commits=$(( (RANDOM % 7) + 7 ))
+          fi
+
+          today=$(date +%Y-%m-%d)
+          pool_size=${#messages[@]}
+
+          times=()
+          for ((c=1; c<=total_commits; c++)); do
+            rand_sec=$(( (10 * 3600) + (RANDOM % (11 * 3600 + 2700)) ))
+            times+=("$rand_sec")
+          done
+          IFS=$'\n' sorted_times=($(sort -n <<<"${times[*]}"))
+          unset IFS
+
+          seq_num=1
+          for sec in "${sorted_times[@]}"; do
+            h=$((sec / 3600))
+            m=$(((sec % 3600) / 60))
+            s=$((sec % 60))
+            formatted_time=$(printf "%02d:%02d:%02d" $h $m $s)
+            formatted_date="${today} ${formatted_time} +0700"
+
+            msg_idx=$((RANDOM % pool_size))
+            commit_msg="${messages[$msg_idx]}"
+            payload_hash=$(echo -n "${formatted_date}-${seq_num}-${commit_msg}" | sha256sum | awk '{print $1}')
+
+            printf "timestamp: %s\nsequence: %d/%d\nmessage: %s\nhash: %s\n" \
+              "$formatted_date" "$seq_num" "$total_commits" "$commit_msg" "$payload_hash" > .activity_log
+
+            git add .activity_log
+            GIT_AUTHOR_DATE="${formatted_date}" GIT_COMMITTER_DATE="${formatted_date}" \
+              git commit -m "${commit_msg}" > /dev/null 2>&1
+
+            seq_num=$((seq_num + 1))
+          done
+
+          git push origin main

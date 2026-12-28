@@ -1,4 +1,4 @@
-timestamp: 2026-12-28 11:51:51 +0700
-sequence: 5/11
+timestamp: 2026-12-28 14:21:07 +0700
+sequence: 6/11
 message: fix: handle edge case in socket timeout recovery
-hash: ae9a4fb3df9844ff524fbf1b2fb7fc7c4348e2be4b17b0c5ea2f7e1e83218dd5
+hash: 89365ff9e3a1ce3d1db818c49359b11350c5fd053f0219fb6dc7f24a2d0ebd7f
